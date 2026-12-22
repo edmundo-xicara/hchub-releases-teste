@@ -1,7 +1,7 @@
 {
-  "version": "0.5.73",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases-teste/releases/download/v0.5.73/hchub-0.5.73.zip",
-  "notes": "TESTE Windows: atualizar pelo .vbs escondido do painel.",
+  "version": "0.5.74",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases-teste/releases/download/v0.5.74/hchub-0.5.74.zip",
+  "notes": "TESTE Windows: painel nao mostra erro quando o watcher aplica a atualizacao.",
   "minPremiere": "25.6.0",
   "publishedAt": "2026-12-22"
 }
