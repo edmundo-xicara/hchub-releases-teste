@@ -1,7 +1,7 @@
 {
-  "version": "0.5.74",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases-teste/releases/download/v0.5.74/hchub-0.5.74.zip",
-  "notes": "TESTE Windows: painel nao mostra erro quando o watcher aplica a atualizacao.",
+  "version": "0.5.75",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases-teste/releases/download/v0.5.75/hchub-0.5.75.zip",
+  "notes": "TESTE Windows: conferir mensagem do painel.",
   "minPremiere": "25.6.0",
   "publishedAt": "2026-12-22"
 }
