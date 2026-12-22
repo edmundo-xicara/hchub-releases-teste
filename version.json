@@ -1,7 +1,7 @@
 {
-  "version": "0.5.71",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases-teste/releases/download/v0.5.71/hchub-0.5.71.zip",
-  "notes": "TESTE Windows: corrige quadro solto do Skip Silence; terminais escondidos.",
+  "version": "0.5.72",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases-teste/releases/download/v0.5.72/hchub-0.5.72.zip",
+  "notes": "TESTE Windows: painel abre o atualizador escondido (.vbs).",
   "minPremiere": "25.6.0",
   "publishedAt": "2026-12-22"
 }
